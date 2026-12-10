@@ -1,5 +1,7 @@
 # U.S. homicide by offender and victim race, 2024
 
+> **Provisional-data notice:** The detailed race matrix is provisional; **541 cases remain unreconciled**. Use the published FBI Table 6 as the primary benchmark. The separate Asian/Native/Pacific Islander reconstruction is provided for audit and must not be presented as a verified reproduction.
+
 Start with [the readable tables and percentages](processed/tables.md). Machine-readable results are in [results.json](processed/results.json).
 
 The VPC report's **42.5% White figure refers to homicide victims**, using CDC mortality data. The FBI pairing table covers a smaller set of reported single-victim/single-offender cases; it cannot be directly compared with nationwide CDC mortality totals.
