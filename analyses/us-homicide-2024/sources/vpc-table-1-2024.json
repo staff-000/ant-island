@@ -1,0 +1,11 @@
+{
+  "source": "https://vpc.org/publication/black-homicide-victimization-in-the-united-states-an-analysis-of-2024-homicide-data/",
+  "table": "Table 1: homicide and firearm homicide victimization rates by race, 2024",
+  "report_date": "2026-07-14",
+  "accessed": "2026-12-10",
+  "provenance": "Homicide counts manually transcribed from VPC Table 1, which attributes them to CDC WISQARS accessed April 2026. Not an independent CDC extract.",
+  "victim_labels": ["Black", "White", "American Indian/Alaska Native", "Asian (including Native Hawaiian/Pacific Islander)", "More than one race"],
+  "victim_counts": [10533, 8565, 366, 337, 361],
+  "total": 20162,
+  "published_shares_percent": [52.2, 42.5, 1.8, 1.7, 1.8]
+}
